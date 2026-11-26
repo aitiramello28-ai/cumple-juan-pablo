@@ -31,6 +31,7 @@
 
     img {
       width: 100%;
+      height: auto;
       border-radius: 18px;
       box-shadow: 0 10px 35px #0005;
     }
@@ -65,41 +66,58 @@
 </head>
 
 <body>
+
   <div class="tarjeta">
-    <img src="foto-cumple.png"
+
+    <img src="¡Feliz cumpleaños, Juan Pablo! (1).png"
          alt="¡Feliz cumpleaños Juan Pablo!">
 
     <h1>¡Feliz cumpleaños Juan Pablo!</h1>
 
     <p>Esta sorpresa viene con música 🎶</p>
 
-    <div id="cuenta">La canción comienza en 10...</div>
+    <div id="cuenta">
+      La canción comienza en 10...
+    </div>
 
     <a id="boton" href="https://www.youtube.com/watch?v=ID_DEL_VIDEO">
       ¡Escuchar la canción!
     </a>
+
   </div>
 
   <script>
+
     const enlace = "https://www.youtube.com/watch?v=ID_DEL_VIDEO";
 
     let segundos = 10;
+
     const cuenta = document.getElementById("cuenta");
 
     const temporizador = setInterval(() => {
+
       segundos--;
 
       if (segundos > 0) {
+
         cuenta.textContent =
           "La canción comienza en " + segundos + "...";
+
       } else {
+
         clearInterval(temporizador);
+
         cuenta.textContent = "¡A cantar! 🎵";
+
         window.location.href = enlace;
+
       }
+
     }, 1000);
 
     document.getElementById("boton").href = enlace;
+
   </script>
+
 </body>
 </html>
